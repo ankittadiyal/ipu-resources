@@ -1,0 +1,587 @@
+.results-page {
+  padding: 48px 0 74px;
+}
+
+.results-intro {
+  margin-bottom: 25px;
+}
+
+.results-eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+
+.results-intro h1 {
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 650;
+  letter-spacing: -1.8px;
+  line-height: 1.1;
+}
+
+.results-intro > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.results-disclaimer {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 13px 16px;
+  border: 1px solid var(--hero-border);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  background: var(--hero-base);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.results-disclaimer strong {
+  flex: 0 0 auto;
+  color: var(--accent-dark);
+  font-size: 12px;
+}
+
+.results-panel,
+.results-summary-section,
+.results-performance-section {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--surface);
+}
+
+.results-section-heading,
+.results-chart-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 17px;
+}
+
+.results-section-heading .results-eyebrow {
+  margin-bottom: 5px;
+}
+
+.results-section-heading h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.5px;
+}
+
+.results-demo-badge,
+.demo-mark {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: var(--hero-base);
+  color: var(--accent-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.student-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.student-profile-item {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.student-profile-item dt {
+  margin-bottom: 7px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.student-profile-item dd {
+  overflow-wrap: anywhere;
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.student-profile-item > span {
+  color: var(--accent-dark);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.academic-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.academic-summary-card {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--hero-base);
+}
+
+.academic-summary-card p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.academic-summary-card strong {
+  color: var(--ink);
+  font-size: clamp(21px, 2.4vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.academic-summary-card > span {
+  margin-left: 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.academic-summary-card small {
+  display: block;
+  margin-top: 8px;
+  color: var(--accent-dark);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.results-filter-section {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 28px;
+  padding: 17px 20px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--surface);
+}
+
+.results-filter-section .results-eyebrow {
+  margin-bottom: 5px;
+}
+
+.results-filter-section h2 {
+  margin: 0 0 5px;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.results-filter-section > div > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.semester-filter {
+  min-width: 190px;
+}
+
+.semester-filter span {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.semester-filter select {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+}
+
+.semester-filter select:focus-visible {
+  border-color: var(--hover-border);
+  outline: 3px solid rgba(126, 91, 214, 0.13);
+}
+
+.results-performance-section {
+  margin-top: 20px;
+}
+
+.semester-sgpa-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.semester-sgpa-card {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.semester-sgpa-card.is-selected {
+  border-color: var(--hover-border);
+  background: var(--hero-base);
+}
+
+.semester-sgpa-card > span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.semester-sgpa-card strong {
+  color: var(--ink);
+  font-size: 20px;
+  letter-spacing: -0.4px;
+}
+
+.semester-sgpa-card small {
+  color: var(--accent-dark);
+  font-size: 9px;
+  font-weight: 650;
+}
+
+.selected-performance {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: var(--hero-base);
+}
+
+.selected-performance > span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.selected-performance strong {
+  color: var(--ink);
+  font-size: 19px;
+}
+
+.selected-performance small {
+  margin-left: auto;
+  color: var(--accent-dark);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.results-chart-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 13px;
+  margin-top: 14px;
+}
+
+.results-chart-card {
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface);
+}
+
+.results-chart-heading {
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.results-chart-heading h3 {
+  margin: 0 0 4px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.results-chart-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.gpa-journey-chart {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.chart-grid-line {
+  stroke: var(--line);
+  stroke-dasharray: 4 5;
+  stroke-width: 1;
+}
+
+.chart-axis-label {
+  fill: var(--muted);
+  font-family: inherit;
+  font-size: 11px;
+}
+
+.chart-semester-label {
+  font-size: 10px;
+}
+
+.gpa-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.gpa-point {
+  fill: var(--surface);
+  stroke: var(--accent-dark);
+  stroke-width: 3;
+}
+
+.gpa-point.is-selected {
+  fill: var(--accent-dark);
+  stroke: var(--surface);
+  stroke-width: 3;
+}
+
+.grade-bars {
+  display: grid;
+  gap: 15px;
+  padding: 12px 0 6px;
+}
+
+.grade-bar-row {
+  display: grid;
+  grid-template-columns: 35px minmax(0, 1fr) 25px;
+  align-items: center;
+  gap: 9px;
+}
+
+.grade-name,
+.grade-count {
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.grade-count {
+  color: var(--muted);
+  text-align: right;
+}
+
+.grade-bar-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: var(--hero-base);
+}
+
+.grade-bar {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+}
+
+.transcript-panel {
+  margin-top: 20px;
+}
+
+.transcript-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.transcript-table {
+  width: 100%;
+  min-width: 790px;
+  border-collapse: collapse;
+  background: var(--surface);
+}
+
+.transcript-table th,
+.transcript-table td {
+  padding: 12px 13px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 11px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.transcript-table th {
+  background: var(--hero-base);
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.transcript-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.transcript-table td:nth-child(2) {
+  min-width: 220px;
+  white-space: normal;
+}
+
+.demo-mark {
+  margin-left: 3px;
+  padding: 3px 5px;
+  font-size: 8px;
+}
+
+.transcript-grade,
+.result-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 35px;
+  padding: 4px 7px;
+  border-radius: 6px;
+  background: var(--hero-base);
+  color: var(--accent-dark);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.result-status {
+  background: var(--hero-base);
+  color: var(--muted);
+}
+
+.results-empty-state {
+  margin: 0;
+  padding: 24px 18px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 850px) {
+  .student-profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .academic-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .results-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .results-page {
+    padding: 36px 0 54px;
+  }
+
+  .results-intro h1 {
+    font-size: 34px;
+  }
+
+  .results-disclaimer,
+  .results-filter-section {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .results-disclaimer {
+    padding: 12px;
+  }
+
+  .results-panel,
+  .results-summary-section,
+  .results-performance-section {
+    padding: 15px;
+  }
+
+  .results-section-heading {
+    align-items: flex-start;
+  }
+
+  .student-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .academic-summary-grid {
+    gap: 9px;
+  }
+
+  .academic-summary-card {
+    padding: 12px;
+  }
+
+  .results-filter-section {
+    padding: 15px;
+  }
+
+  .semester-filter {
+    width: 100%;
+  }
+
+  .semester-sgpa-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .selected-performance {
+    flex-wrap: wrap;
+  }
+
+  .results-chart-card {
+    padding: 12px;
+  }
+}
