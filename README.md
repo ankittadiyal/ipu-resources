@@ -1,5 +1,27 @@
 # React + Vite
 
+## Run the app and API
+
+Install dependencies and create a local environment file:
+
+```sh
+npm install
+cp .env.example .env
+```
+
+Start the Vite frontend and Express API together:
+
+```sh
+npm run dev
+```
+
+The frontend runs at `http://localhost:5173` and the API at `http://localhost:3001`.
+Check the API with `http://localhost:3001/api/health`. Only the configured Vite origin
+is allowed by the API's CORS settings.
+
+You can also run the processes separately with `npm run dev:client` and
+`npm run dev:server`. Use `npm run start:server` to start the API without watch mode.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
